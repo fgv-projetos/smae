@@ -753,7 +753,6 @@ for (const codModulo in PrivConfig) {
         if (typeof priv[1] == 'string') todosPrivilegios.push(priv[0]);
     }
 }
-console.log(todosPrivilegios);
 
 const SMAECadastroBasico: ListaDePrivilegios[] = [
     'CadastroOrgao.inserir',
